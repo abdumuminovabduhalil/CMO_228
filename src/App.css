@@ -1,0 +1,49 @@
+:root {
+  --primary: #6366f1;
+  --bg: #ffffff;
+  --gray: #9ca3af;
+}
+
+body {
+  margin: 0;
+  background-color: #f9fafb;
+  font-family: sans-serif;
+}
+
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+/* Navbar */
+.navbar { display: flex; justify-content: space-between; padding: 30px 50px; align-items: center; }
+.logo { font-size: 24px; font-weight: bold; }
+.nav-links a { margin-left: 20px; text-decoration: none; color: var(--gray); font-weight: 500; }
+.nav-links a:hover { color: var(--primary); }
+
+/* Dashboard Grid */
+.grid { display: grid; grid-template-cols: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.card { background: white; padding: 25px; border-radius: 20px; border: 1px solid #eee; text-decoration: none; color: black; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+.dot { width: 12px; height: 12px; border-radius: 50%; margin-bottom: 15px; }
+.dot-green { background: #22c55e; }
+.dot-yellow { background: #eab308; }
+.dot-red { background: #ef4444; }
+.card-date { font-size: 18px; font-weight: bold; }
+.card-score { color: var(--gray); margin-top: 5px; }
+
+/* Forms & Details */
+.form-wrapper { display: flex; justify-content: center; }
+.form-card, .detail-card { background: white; padding: 40px; border-radius: 30px; width: 100%; max-width: 500px; border: 1px solid #eee; }
+input, select, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 10px; }
+.btn-save { background: var(--primary); color: white; border: none; padding: 15px; width: 100%; border-radius: 12px; font-weight: bold; cursor: pointer; }
+
+/* Detail Specifics */
+.bar-bg { background: #f3f4f6; height: 10px; border-radius: 5px; margin: 15px 0; }
+.bar-fill { background: var(--primary); height: 100%; border-radius: 5px; }
+.btn-delete { background: #ef4444; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; }
+.btn-back { background: #e5e7eb; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; }
+
+/* Stats */
+.stats-grid { display: flex; gap: 20px; }
+.stat-item { padding: 30px; border-radius: 20px; flex: 1; }
+.happy { background: #f0fdf4; color: #166534; }
+.sad { background: #fef2f2; color: #991b1b; }
+.average { background: #eef2ff; color: #3730a3; }
+.stat-item p { font-size: 32px; font-weight: bold; margin: 0; }
